@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+html, body, #__nuxt { min-height: 100%; }
+body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; background: #e9edf3; color: #242633; }

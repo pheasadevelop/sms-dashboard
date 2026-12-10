@@ -179,7 +179,7 @@ onMounted(loadData)
         <button class="icon-btn"><Mail :size="17" /></button>
         <div class="profile">
           <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=faces" alt="Administrator">
-          <span>Omar Faruk</span><ChevronDown :size="14" />
+          <span>KB</span><ChevronDown :size="14" />
         </div>
       </div>
     </header>
